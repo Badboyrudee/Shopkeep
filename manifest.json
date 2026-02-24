@@ -1,0 +1,42 @@
+{
+  "name": "ShopKeep — Electrical Shop",
+  "short_name": "ShopKeep",
+  "description": "Electrical shop management — inventory, sales, expenses & change calculator",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1610",
+  "theme_color": "#1a1610",
+  "lang": "en-GH",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity", "finance"],
+  "shortcuts": [
+    {
+      "name": "Record Sale",
+      "short_name": "Sale",
+      "description": "Quickly record a sale",
+      "url": "./index.html#sales",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Change Calculator",
+      "short_name": "Change",
+      "description": "Calculate customer change",
+      "url": "./index.html#change",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
